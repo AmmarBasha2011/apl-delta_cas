@@ -1,0 +1,20 @@
+{
+  "name": "delta_cas",
+  "package": "delta-cas",
+  "version": "1.0.0",
+  "title": "مكتبة delta_cas للغة APL",
+  "description": "مكتبة delta_cas للغة APL. كلمات عربية للغة APL تلف حزمة delta_cas.",
+  "entry": "delta_cas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "delta-cas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "delta_cas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-delta_cas"
+}
