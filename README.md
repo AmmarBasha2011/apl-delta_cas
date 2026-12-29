@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة delta_cas للغة APL
 
 مكتبة delta_cas للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `delta_cas`.
